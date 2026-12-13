@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/hetx19/LeetCode_DSA/tree/main/0090-subsets-ii/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/hetx19/LeetCode_DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/hetx19/LeetCode_DSA/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0119-pascals-triangle-ii](https://github.com/hetx19/LeetCode_DSA/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/hetx19/LeetCode_DSA/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hetx19/LeetCode_DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/hetx19/LeetCode_DSA/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
@@ -358,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/hetx19/LeetCode_DSA/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0097-interleaving-string](https://github.com/hetx19/LeetCode_DSA/tree/main/0097-interleaving-string/) | Medium |
 | [0115-distinct-subsequences](https://github.com/hetx19/LeetCode_DSA/tree/main/0115-distinct-subsequences/) | Hard |
+| [0119-pascals-triangle-ii](https://github.com/hetx19/LeetCode_DSA/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/hetx19/LeetCode_DSA/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hetx19/LeetCode_DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/hetx19/LeetCode_DSA/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
