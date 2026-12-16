@@ -14,17 +14,18 @@ private:
 
 public:
     bool isHappy(int n) {
-        unordered_set<int> visited;
+        int slow = generateNextNumber(n);
+        int fast = generateNextNumber(slow);
 
-        while (visited.count(n) == 0) {
-            visited.insert(n);
-            n = generateNextNumber(n);
-
-            if (n == 1) {
+        while (fast != slow) {
+            if (fast == 1) {
                 return true;
             }
+
+            slow = generateNextNumber(slow);
+            fast = generateNextNumber(generateNextNumber(fast));
         }
 
-        return false;
+        return slow == 1;
     }
 };
