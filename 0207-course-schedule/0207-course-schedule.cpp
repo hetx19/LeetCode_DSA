@@ -1,43 +1,38 @@
 class Solution {
 public:
     bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        vector<vector<int>> adj(numCourses);
+        vector<vector<int>> adjList(numCourses);
+        vector<int> indegree(numCourses);
 
         for (auto &pre : prerequisites) {
-            adj[pre[0]].push_back(pre[1]);
+            adjList[pre[1]].push_back(pre[0]);
+            indegree[pre[0]]++;
         }
 
-        vector<int> indegree(numCourses, 0);
-
-        for (int i = 0; i < numCourses; i++) {
-            for (auto it : adj[i]) {
-                indegree[it]++;
-            }
-        }
-
+        int count = 0;
         queue<int> q;
-        for (int i = 0; i < numCourses; i++) {
-            if (indegree[i] == 0) {
-                q.push(i);
+
+        for (int node = 0; node < numCourses; node++) {
+            if (indegree[node] == 0) {
+                q.push(node);
             }
         }
-
-        int cnt = 0;
 
         while (!q.empty()) {
             int node = q.front();
             q.pop();
 
-            cnt++;
+            count++;
 
-            for (int it : adj[node]) {
-                indegree[it]--;
-                if (indegree[it] == 0) {
-                    q.push(it);
+            for (auto &neighbour : adjList[node]) {
+                indegree[neighbour]--;
+
+                if (indegree[neighbour] == 0) {
+                    q.push(neighbour);
                 }
             }
         }
 
-        return cnt == numCourses;
+        return count == numCourses;
     }
 };
