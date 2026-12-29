@@ -630,6 +630,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/hetx19/LeetCode_DSA/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0160-intersection-of-two-linked-lists](https://github.com/hetx19/LeetCode_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/hetx19/LeetCode_DSA/tree/main/0202-happy-number/) | Easy |
+| [0208-implement-trie-prefix-tree](https://github.com/hetx19/LeetCode_DSA/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/hetx19/LeetCode_DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/hetx19/LeetCode_DSA/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0645-set-mismatch](https://github.com/hetx19/LeetCode_DSA/tree/master/0645-set-mismatch) |
@@ -876,6 +877,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/hetx19/LeetCode_DSA/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/hetx19/LeetCode_DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0179-largest-number](https://github.com/hetx19/LeetCode_DSA/tree/main/0179-largest-number/) | Medium |
+| [0208-implement-trie-prefix-tree](https://github.com/hetx19/LeetCode_DSA/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/hetx19/LeetCode_DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/hetx19/LeetCode_DSA/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/hetx19/LeetCode_DSA/tree/main/0516-longest-palindromic-subsequence/) | Medium |
@@ -940,6 +942,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0155-min-stack](https://github.com/hetx19/LeetCode_DSA/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/hetx19/LeetCode_DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0208-implement-trie-prefix-tree](https://github.com/hetx19/LeetCode_DSA/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [1472-design-browser-history](https://github.com/hetx19/LeetCode_DSA/tree/main/1472-design-browser-history/) | Medium |
 | [2169-simple-bank-system](https://github.com/hetx19/LeetCode_DSA/tree/master/2169-simple-bank-system) |
 | [2296-design-a-text-editor](https://github.com/hetx19/LeetCode_DSA/tree/main/2296-design-a-text-editor/) | Hard |
@@ -1229,4 +1232,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/hetx19/LeetCode_DSA/tree/main/0207-course-schedule/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/hetx19/LeetCode_DSA/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 <!---LeetCode Topics End-->
