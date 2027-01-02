@@ -1,21 +1,18 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        int highest = -1, sHighest = -1;
+        bool seen = false;
 
-        for (char ch : s) {
-            if (ch >= '0' && ch <= '9') {
-                int num = ch - '0';
-
-                if (num > highest) {
-                    sHighest = highest;
-                    highest = num;
-                } else if (num < highest && num > sHighest) {
-                    sHighest = num;
+        for (char d : "9876543210") {
+            if (s.contains(d)) {
+                if (seen) {
+                    return d - '0';
                 }
+
+                seen = true;
             }
         }
 
-        return sHighest;
+        return -1;
     }
 };
